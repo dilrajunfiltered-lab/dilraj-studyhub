@@ -1,0 +1,7 @@
+/* Dilraj StudyHub - Mobile Responsive Design */
+
+@media (max-width: 768px) {
+    .container {
+        width: 94%;
+    }
+}
